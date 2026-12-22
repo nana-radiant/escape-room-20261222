@@ -1,0 +1,41 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>The Night Archivist — an escape room</title>
+<link rel="stylesheet" href="css/style.css">
+</head>
+<body>
+<div id="app">
+  <header id="topbar">
+    <div id="brand">THE NIGHT ARCHIVIST</div>
+    <div id="objective">Find a way out of the archive.</div>
+    <div id="stats">
+      <span id="timer" title="Time">00:00</span>
+      <span id="clicks" title="Clicks">0 clicks</span>
+      <button id="hintBtn" type="button">Hint</button>
+      <button id="muteBtn" type="button" aria-label="Toggle sound">Sound on</button>
+      <button id="restartBtn" type="button">Restart</button>
+    </div>
+  </header>
+
+  <main id="stage">
+    <canvas id="room" width="1280" height="680"></canvas>
+    <div id="tooltip" hidden></div>
+    <div id="toast" hidden></div>
+    <div id="modalWrap" hidden>
+      <div id="modal" role="dialog" aria-modal="true"></div>
+    </div>
+    <div id="overlay" hidden></div>
+  </main>
+
+  <footer id="inventoryBar">
+    <div id="invLabel">INVENTORY</div>
+    <div id="inventory"></div>
+    <div id="invHint">Click objects to examine. Select an item, then click where to use it.</div>
+  </footer>
+</div>
+<script type="module" src="js/main.js"></script>
+</body>
+</html>
